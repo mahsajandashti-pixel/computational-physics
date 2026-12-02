@@ -1,106 +1,58 @@
-# Computational Physics Journey
+# Computational Physics Portfolio
 
-A learning journey through physics and scientific programming, starting from classical mechanics and gradually progressing toward modern physics and quantum mechanics.
+## Overview
 
-This repository contains numerical simulations, mathematical models, and computational experiments implemented in Python.
+This repository documents my independent studies in physics, mathematics, and scientific programming using Python.
 
-# Learning Path
+My objective is to develop a deeper understanding of physical phenomena through mathematical modeling, numerical simulations, and computational analysis, while preparing for undergraduate studies in physics.
 
-1. Classical Mechanics
+## Current Projects
 
-Starting with fundamental Newtonian physics:
+| Project | Physical Concepts | Status |
+|---|---|---|
+| Projectile Motion Without Air Resistance | Classical mechanics and kinematics | Implemented |
+| Projectile Motion With Air Resistance | Newtonian mechanics, drag forces, and numerical integration | Implemented |
 
-- Projectile motion 
-- Free fall
-- Motion with air resistance
-- Newton's laws of motion
-- Work and energy
-- Conservation of momentum
-- Circular motion
-- Simple harmonic motion
-- Coupled oscillations
+## Computational Methods
 
-2. Waves and Oscillations
+- Euler method
+- Numerical integration of equations of motion
+- Computational modeling of physical systems
+- Scientific data visualization
 
-- Simple harmonic oscillators
-- Damped oscillations
-- Driven oscillations
-- Resonance
-- Wave motion
-- Standing waves
-
-3. Electromagnetism
-
-- Electric fields
-- Electric potential
-- Magnetic fields
-- Charged particle motion
-- Electromagnetic waves
-
-4. Relativity
-
-- Special relativity
-- Time dilation
-- Length contraction
-- Relativistic momentum and energy
-- Mass–energy equivalence
-
-5. Quantum Mechanics
-
-Gradually moving toward computational quantum mechanics:
-
-- Wave functions
-- Probability density
-- Schrödinger equation
-- Infinite potential well
-- Quantum harmonic oscillator
-- Tunneling
-- Numerical solutions of quantum systems
-
-6. Modern Physics
-
-- Atomic physics
-- Nuclear physics
-- Particle physics
-- Computational models of physical systems
-
-# Current Project
-
-Projectile Motion with Air Resistance
-
-The first project in this repository studies projectile motion under gravity and air resistance.
-
-The equations of motion are solved numerically using the Euler method, and the results are visualized using Matplotlib.
-
-# Technologies
+## Tools and Technologies
 
 - Python
 - NumPy
 - Matplotlib
 - Jupyter Notebook
 
-# Numerical Methods
+## Research Interests
 
-The repository will gradually introduce numerical techniques commonly used in computational physics, including:
+- Classical Mechanics
+- Computational Physics
+- Special Relativity
+- Quantum Mechanics
+- Particle Physics
+- Modern Physics
 
-- Euler method
+## Future Development
+
+- Numerical accuracy and error analysis
 - Runge–Kutta methods
-- Numerical integration
-- Numerical differentiation
-- Root-finding
-- Numerical solutions of differential equations
-- Numerical solutions of partial differential equations
+- Damped and driven harmonic oscillators
+- Orbital mechanics
+- Special relativity simulations
+- Introductory computational quantum mechanics
 
-# Goal
+## Academic Objective
 
-The goal of this repository is to develop a strong foundation in:
+To build a strong foundation in physics, mathematics, and computational methods in preparation for undergraduate education and future scientific research.
 
-Physics + Mathematics + Scientific Programming + Computational Modeling
+## Author
 
-The projects will gradually increase in mathematical and computational complexity, beginning with classical mechanics and eventually reaching quantum mechanics and modern physics.
+**Mahsa Sadat Dashti**
 
-# Author
+Aspiring Physics Student | Scientific Programming Enthusiast
 
-# Mahsa Sadat Dashti
-
-Physics Student
+This portfolio is an ongoing independent educational project.
