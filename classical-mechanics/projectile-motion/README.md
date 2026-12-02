@@ -1,4 +1,3 @@
-# Projectile Motion
 # Projectile Motion Simulation
 
 ## 1. Overview
